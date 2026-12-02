@@ -54,17 +54,9 @@ I enjoy turning complex ideas into practical, efficient, and reliable software p
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-### GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ian-yitzhak&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ian-yitzhak&layout=compact&theme=tokyonight&hide_border=true)
-
 ![GitHub Streak](https://streak-stats.demolab.com?user=ian-yitzhak&theme=tokyonight&hide_border=true)
 
-### Contribution Activity
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=ian-yitzhak&theme=tokyo-night&hide_border=true)
 
 ### Currently Interested In
 
